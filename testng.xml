@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AAMS">
+  <test name="Content Creator">
+    <classes>
+      <class name="com.ContentCreator.testcases.TC001_AccountLogin"/>
+      <class name="com.ContentCreator.testcases.TC002_HomePage"></class>
+      <class name="com.ContentCreator.testcases.TC003_MyContent"></class>
+     <class name="com.ContentCreator.testcases.TestBase"></class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

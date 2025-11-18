@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ContentCreator]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Content Creator(failed)">
+    <classes>
+      <class name="com.ContentCreator.testcases.TC003_MyContent">
+        <methods>
+          <include name="testFullContentCreation"/>
+        </methods>
+      </class> <!-- com.ContentCreator.testcases.TC003_MyContent -->
+      <class name="com.ContentCreator.testcases.TC002_HomePage">
+        <methods>
+          <include name="homePage"/>
+        </methods>
+      </class> <!-- com.ContentCreator.testcases.TC002_HomePage -->
+    </classes>
+  </test> <!-- Content Creator(failed) -->
+</suite> <!-- Failed suite [ContentCreator] -->
